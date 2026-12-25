@@ -1,0 +1,1 @@
+import{p as c,S as m}from"./spot-frame.Byv1Til1.js";document.querySelectorAll(".example").forEach(e=>{const a=e.querySelector("[data-whole]"),o=[...e.querySelectorAll("[data-spot]")],s=l=>{const[r,p,t]=l.dataset.spot.split(" ").map(Number);return{x:r,y:p,w:t,h:t}};c(new m(a,{stage:e}),o,s,!0)});

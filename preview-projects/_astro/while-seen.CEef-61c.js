@@ -1,0 +1,1 @@
+function d(c,i,r=0,n){let t=!1,o=!1;const s=()=>{const e=t&&!document.hidden;e!==o&&i(o=e)},a=n?{root:document,rootMargin:n}:{};new IntersectionObserver(e=>{t=e[e.length-1].isIntersecting,s()},{threshold:r,...a}).observe(c),document.addEventListener("visibilitychange",s)}export{d as w};

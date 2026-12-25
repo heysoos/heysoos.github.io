@@ -1,0 +1,1 @@
+import{w as c}from"./while-seen.CEef-61c.js";const o=document.querySelectorAll("[data-slot-video]");window.matchMedia("(prefers-reduced-motion: reduce)").matches?o.forEach(e=>{e.controls=!0}):o.forEach(e=>c(e,r=>{r?e.play().catch(t=>{t.name==="NotAllowedError"&&(e.controls=!0)}):e.pause()},.15));
